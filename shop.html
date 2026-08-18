@@ -1,0 +1,1005 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>BabyBloom | Shop</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+
+
+<style>
+
+body{
+    font-family: Arial, sans-serif;
+    background:#fff9fb;
+}
+
+
+/* Navbar */
+
+.logo{
+    font-size:30px;
+    font-weight:800;
+    color:#ff5c91;
+}
+
+.nav-link{
+    font-weight:500;
+}
+
+
+
+/* Hero */
+
+.shop-hero{
+
+    background:
+    linear-gradient(90deg,#ffe4eecc,#ffffffcc),
+    url("https://images.unsplash.com/photo-1519689680058-324335c77eba?w=1600");
+
+    background-size:cover;
+    background-position:center;
+
+    padding:90px 0;
+
+}
+
+
+.shop-hero h1{
+
+    font-size:55px;
+    font-weight:800;
+
+}
+
+
+.shop-hero span{
+
+    color:#ff5c91;
+
+}
+
+
+
+
+/* Category */
+
+
+.category-btn{
+
+    border-radius:50px;
+    padding:12px 25px;
+    border:1px solid #ff5c91;
+    color:#ff5c91;
+
+}
+
+
+.category-btn:hover{
+
+    background:#ff5c91;
+    color:white;
+
+}
+
+
+
+
+
+/* Product Card */
+
+
+.product-card{
+
+    border:none;
+    border-radius:20px;
+    overflow:hidden;
+    background:white;
+    transition:.3s;
+
+}
+
+
+.product-card:hover{
+
+    transform:translateY(-10px);
+    box-shadow:0 15px 30px #ddd;
+
+}
+
+
+
+.product-card img{
+
+    height:260px;
+    width:100%;
+    object-fit:cover;
+
+}
+
+
+
+.product-image{
+
+    position:relative;
+
+}
+
+
+
+.discount{
+
+    position:absolute;
+    top:15px;
+    left:15px;
+
+    background:#ff5c91;
+    color:white;
+
+    padding:7px 15px;
+    border-radius:20px;
+
+}
+
+
+.heart{
+
+    position:absolute;
+    right:15px;
+    top:15px;
+
+    background:white;
+    border-radius:50%;
+    width:40px;
+    height:40px;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+}
+
+
+
+.price{
+
+    color:#ff5c91;
+    font-size:22px;
+    font-weight:bold;
+
+}
+
+
+.old{
+
+    color:#999;
+    text-decoration:line-through;
+
+}
+
+
+
+
+/* Newsletter */
+
+.newsletter{
+
+    background:#ffe1eb;
+    border-radius:25px;
+
+}
+
+
+
+/* Footer */
+
+
+footer{
+
+    background:#222;
+    color:white;
+
+}
+
+
+</style>
+
+
+</head>
+
+
+<body>
+
+
+<!-- NAVBAR -->
+
+
+<nav class="navbar navbar-expand-lg bg-white shadow-sm sticky-top">
+
+<div class="container">
+
+
+<a class="navbar-brand logo" href="#">
+
+<i class="bi bi-heart-fill"></i>
+BabyBloom
+
+</a>
+
+
+
+<button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbar">
+
+<span class="navbar-toggler-icon"></span>
+
+</button>
+
+
+
+
+<div class="collapse navbar-collapse" id="navbar">
+
+
+<ul class="navbar-nav ms-auto">
+
+
+<li class="nav-item">
+<a class="nav-link" href="index.html" style="color: black;"><b>Home</b></a>
+</li>
+
+
+<li class="nav-item">
+<a class="nav-link active" href="shop.html" style="color: black;"><b>Shop</b></a>
+</li>
+
+
+<li class="nav-item">
+<a class="nav-link" href="about.html" style="color: black;"><b>About</b></a>
+</li>
+
+
+<li class="nav-item">
+<a class="nav-link" href="contact.html" style="color: black;"><b>Contact</b></a>
+</li>
+
+
+
+
+
+</ul>
+
+
+</div>
+
+
+</div>
+
+</nav>
+
+
+
+
+
+
+
+<!-- HERO -->
+
+
+<section class="shop-hero">
+
+<div class="container">
+
+
+<div class="row align-items-center">
+
+
+<div class="col-lg-7">
+
+
+<h1>
+
+Cute Baby
+<span>Collection</span>
+
+</h1>
+
+
+<p class="lead">
+
+Discover comfortable clothes, toys and essentials made for your little angels.
+
+</p>
+
+
+
+<div class="input-group mt-4">
+
+
+<input class="form-control"
+placeholder="Search products...">
+
+
+<button class="btn btn-danger">
+
+<i class="bi bi-search"></i>
+
+</button>
+
+
+</div>
+
+
+
+</div>
+
+
+</div>
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+<!-- CATEGORIES -->
+
+
+<section class="container py-5">
+
+
+<h2 class="text-center fw-bold mb-4">
+
+Shop Categories
+
+</h2>
+
+
+<div class="text-center">
+
+
+<button class="category-btn m-2">
+All
+</button>
+
+
+<button class="category-btn m-2">
+Baby Dress
+</button>
+
+
+<button class="category-btn m-2">
+Toys
+</button>
+
+
+<button class="category-btn m-2">
+Shoes
+</button>
+
+
+<button class="category-btn m-2">
+Accessories
+</button>
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+<!-- PRODUCTS -->
+
+
+<section class="container pb-5">
+
+
+<div class="row g-4">
+
+
+
+<!-- PRODUCT -->
+
+
+<div class="col-sm-6 col-lg-3">
+
+
+<div class="card product-card">
+
+
+<div class="product-image">
+
+
+<img src="baby girl.jpg">
+
+
+<span class="discount">
+30% OFF
+</span>
+
+
+<div class="heart">
+
+<i class="bi bi-heart"></i>
+
+</div>
+
+
+</div>
+
+
+<div class="card-body text-center">
+
+
+<h5>
+<b>Baby Girl Dress</b>
+</h5>
+
+
+<p>
+⭐⭐⭐⭐⭐
+</p>
+
+
+<p class="price">
+
+$29.99
+
+</p>
+
+
+<button class="btn btn-dark rounded-pill">
+
+Add Cart
+
+</button>
+
+
+</div>
+
+
+</div>
+
+
+</div>
+
+
+
+
+
+
+
+<div class="col-sm-6 col-lg-3">
+
+
+<div class="card product-card">
+
+
+<div class="product-image">
+
+
+<img src="accessories.jpg">
+
+
+<div class="heart">
+
+<i class="bi bi-heart"></i>
+
+</div>
+
+
+</div>
+
+
+<div class="card-body text-center">
+
+
+<h5>
+<b>Baby Accessories</b>
+</h5>
+
+
+<p>
+⭐⭐⭐⭐
+</p>
+
+
+<p class="price">
+
+$19.99
+
+</p>
+
+
+<button class="btn btn-dark rounded-pill">
+
+Add Cart
+
+</button>
+
+
+</div>
+
+
+</div>
+
+
+</div>
+
+
+
+
+
+
+
+<div class="col-sm-6 col-lg-3">
+
+
+<div class="card product-card">
+
+
+<div class="product-image">
+
+
+<img src="shoe1.webp">
+
+
+<span class="discount">
+New
+</span>
+
+
+</div>
+
+
+<div class="card-body text-center">
+
+
+<h5>
+<b>Baby Shoes</b>
+</h5>
+
+
+<p>
+⭐⭐⭐⭐⭐
+</p>
+
+
+<p class="price">
+
+$24.99
+
+</p>
+
+
+<button class="btn btn-dark rounded-pill">
+
+Add Cart
+
+</button>
+
+
+</div>
+
+
+</div>
+
+
+</div>
+
+
+
+
+
+
+
+<div class="col-sm-6 col-lg-3">
+
+
+<div class="card product-card">
+
+
+<img src="bottle.jpg">
+
+
+<div class="card-body text-center">
+
+
+<h5>
+<b>Baby Feeding Bottle</b>
+</h5>
+
+
+<p>
+⭐⭐⭐⭐
+</p>
+
+
+<p class="price">
+
+$14.99
+
+</p>
+
+
+<button class="btn btn-dark rounded-pill">
+
+Add Cart
+
+</button>
+
+
+</div>
+
+
+</div>
+
+
+</div>
+
+
+<div class="col-sm-6 col-lg-3">
+
+
+<div class="card product-card">
+
+
+<img src="boy baby.jpg">
+
+
+<div class="card-body text-center">
+
+
+<h5>
+<b>Baby boy dress</b>
+</h5>
+
+
+<p>
+⭐⭐⭐⭐
+</p>
+
+
+<p class="price">
+
+$24.99
+
+</p>
+
+
+<button class="btn btn-dark rounded-pill">
+
+Add Cart
+
+</button>
+
+
+</div>
+
+
+</div>
+
+
+</div>
+
+
+<div class="col-sm-6 col-lg-3">
+
+
+<div class="card product-card">
+
+
+<img src="shoes.jpg">
+
+
+<div class="card-body text-center">
+
+
+<h5>
+<b>shoes</b>
+</h5>
+
+
+<p>
+⭐⭐⭐⭐
+</p>
+
+
+<p class="price">
+
+$14.99
+
+</p>
+
+
+<button class="btn btn-dark rounded-pill">
+
+Add Cart
+
+</button>
+
+
+</div>
+
+
+</div>
+
+
+</div>
+
+
+
+<div class="col-sm-6 col-lg-3">
+
+
+<div class="card product-card">
+
+
+<img src="toy.jpg">
+
+
+<div class="card-body text-center">
+
+
+<h5>
+<b>Baby toys</b>
+</h5>
+
+
+<p>
+⭐⭐⭐⭐
+</p>
+
+
+<p class="price">
+
+$34.99
+
+</p>
+
+
+<button class="btn btn-dark rounded-pill">
+
+Add Cart
+
+</button>
+
+
+</div>
+
+
+</div>
+
+
+</div>
+
+
+
+<div class="col-sm-6 col-lg-3">
+
+
+<div class="card product-card">
+
+
+<img src="feeding chair.jpg">
+
+
+<div class="card-body text-center">
+
+
+<h5>
+
+    <b>toddler feeding chair</b>
+</h5>
+
+
+<p>
+⭐⭐⭐⭐
+</p>
+
+
+<p class="price">
+
+$34.99
+
+</p>
+
+
+<button class="btn btn-dark rounded-pill">
+
+Add Cart
+
+</button>
+
+
+</div>
+
+
+</div>
+
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</section>
+
+
+
+
+
+
+
+<!-- NEWSLETTER -->
+
+
+<section class="container pb-5">
+
+
+<div class="newsletter p-5 text-center">
+
+
+<h2>
+Subscribe BabyBloom 💕
+
+</h2>
+
+
+<p>
+Get latest products and offers directly.
+</p>
+
+
+<div class="row justify-content-center">
+
+
+<div class="col-md-6">
+
+
+<div class="input-group">
+
+
+<input class="form-control"
+placeholder="Email Address">
+
+
+<button class="btn btn-danger">
+
+Subscribe
+
+</button>
+
+
+</div>
+
+
+</div>
+
+
+</div>
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+
+<!-- FOOTER -->
+
+
+<footer class="py-4">
+
+
+<div class="container text-center">
+
+
+<h3>
+BabyBloom
+</h3>
+
+
+<p>
+Making childhood more beautiful.
+</p>
+
+
+<div>
+
+<i class="bi bi-facebook mx-2"></i>
+
+<i class="bi bi-instagram mx-2"></i>
+
+<i class="bi bi-twitter mx-2"></i>
+
+</div>
+
+
+<p class="mt-3">
+
+© 2026 BabyBloom. All Rights Reserved.
+
+</p>
+
+
+</div>
+
+
+</footer>
+
+
+
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+
+</body>
+</html>
